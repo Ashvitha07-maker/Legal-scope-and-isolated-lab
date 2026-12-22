@@ -1,0 +1,15 @@
+
+flowchart LR
+  subgraph host["My Windows computer - Firewall ON"]
+    browser["Chrome browser - EdVyro Lab profile"]
+    target["Vidyanta Notice Board practice target - 127.0.0.1:4871"]
+    browser --> target
+  end
+
+  router["Home Wi-Fi router"]
+  phone["My phone - same Wi-Fi"]
+  internet(("Internet"))
+
+  host --- router
+  router --- internet
+  phone -. "Cannot access local practice target" .-> target
